@@ -26,6 +26,7 @@ Each call costs a flat number of credits, stated in the tool's description. Ever
 
 - [Glama listing](https://glama.ai/mcp/servers/ffucucuoglu/linkedin-mcp-server): browse the tools and their quality score, or test the server in the browser
 - [Free jobs dataset](https://github.com/ffucucuoglu/linkedin-jobs-dataset): 10,000 LinkedIn postings and statistics for 41 countries, no key needed
+- [linkfetch-sdk](https://github.com/ffucucuoglu/linkfetch-sdk): the same data from TypeScript, without an agent
 
 ## Setup
 
