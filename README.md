@@ -5,6 +5,7 @@
 [![npm](https://img.shields.io/npm/v/linkfetch-mcp)](https://www.npmjs.com/package/linkfetch-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.linkfetch%2Flinkedin-black)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.linkfetch/linkedin)
+[![linkedin-mcp-server on Glama](https://glama.ai/mcp/servers/ffucucuoglu/linkedin-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/ffucucuoglu/linkedin-mcp-server)
 
 `linkfetch-mcp` gives any AI agent a full set of LinkedIn tools: search every public LinkedIn job since April 2026, look up companies, score and sort them with AI functions, and, through a LinkedIn account you connect, search people and posts, read profiles and your inbox, and send messages and connection requests.
 
@@ -20,6 +21,11 @@ Full tool list with prices, and setup for each client: [linkfetch.io/mcp/claude]
 - **Through your connected LinkedIn account**: people and company search, profiles, employees, posts and reactions, connections, invitations, conversations, messages, comments, reactions, follows
 
 Each call costs a flat number of credits, stated in the tool's description. Every connected account works inside daily and weekly limits that LinkFetch enforces whatever the agent asks for.
+
+## Try it first
+
+- [Glama listing](https://glama.ai/mcp/servers/ffucucuoglu/linkedin-mcp-server): browse the tools and their quality score, or test the server in the browser
+- [Free jobs dataset](https://github.com/ffucucuoglu/linkedin-jobs-dataset): 10,000 LinkedIn postings and statistics for 41 countries, no key needed
 
 ## Setup
 
